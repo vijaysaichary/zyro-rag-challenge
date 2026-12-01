@@ -1,0 +1,13 @@
+-r requirements.txt
+langchain
+langchain-huggingface
+langchain-groq
+langchain-google-genai
+langchain-openai
+faiss-cpu
+sentence-transformers
+transformers
+torch
+huggingface-hub
+langsmith
+cryptography
